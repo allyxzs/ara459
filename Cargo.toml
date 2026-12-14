@@ -1,0 +1,18 @@
+[package]
+name = "ara459"
+version = "0.1.0"
+edition = "2021"
+description = "ARA 459 Poço — auditor local de connection pools e timeouts, sem rede e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara459"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara459"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
