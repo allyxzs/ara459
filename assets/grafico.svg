@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#f3ead8"/>
+<text x="36" y="48" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="#2e4038">ARA 459 — Poço · tamanho dos pools do exemplo</text>
+<text x="36" y="76" font-family="Georgia, serif" font-size="15" fill="#5a6b60">Nem seco, nem transbordando. Soma 272 por instância · projeção 816 contra o teto de 300 do banco.</text>
+<text x="36" y="98" font-family="Georgia, serif" font-size="13" fill="#5a6b60">Barra em escala de raiz quadrada · trecho escuro = minimumIdle · marca vermelha = carga estimada (lei de Little)</text>
+<text x="156" y="146" text-anchor="end" font-family="Georgia, serif" font-size="17" font-weight="bold" fill="#2e4038">principal</text>
+<rect x="170.0" y="118.0" width="560.0" height="44.0" rx="6" fill="#e2d5ba"/>
+<rect x="170.0" y="118.0" width="158.4" height="44.0" rx="6" fill="#2f7d8c"/>
+<rect x="170.0" y="118.0" width="79.2" height="44.0" rx="6" fill="#24332c" fill-opacity="0.55"/>
+<line x1="320.3" y1="112.0" x2="320.3" y2="168.0" stroke="#c22f2f" stroke-width="3"/>
+<text x="326.3" y="108.0" font-family="Georgia, serif" font-size="13" fill="#c22f2f">~18 necessárias (90,0%)</text>
+<text x="338.4" y="146.0" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#2e4038">20</text>
+<text x="170.0" y="182.0" font-family="Georgia, serif" font-size="13" fill="#5a6b60">mínimo ocioso 5</text>
+<text x="156" y="224" text-anchor="end" font-family="Georgia, serif" font-size="17" font-weight="bold" fill="#2e4038">relatorios</text>
+<rect x="170.0" y="196.0" width="560.0" height="44.0" rx="6" fill="#e2d5ba"/>
+<rect x="170.0" y="196.0" width="50.1" height="44.0" rx="6" fill="#b3543f"/>
+<rect x="170.0" y="196.0" width="50.1" height="44.0" rx="6" fill="#24332c" fill-opacity="0.55"/>
+<text x="230.1" y="224.0" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#2e4038">2</text>
+<text x="170.0" y="260.0" font-family="Georgia, serif" font-size="13" fill="#5a6b60">mínimo ocioso 2</text>
+<text x="156" y="302" text-anchor="end" font-family="Georgia, serif" font-size="17" font-weight="bold" fill="#2e4038">legado</text>
+<rect x="170.0" y="274.0" width="560.0" height="44.0" rx="6" fill="#e2d5ba"/>
+<rect x="170.0" y="274.0" width="560.0" height="44.0" rx="6" fill="#7a5c2e"/>
+<rect x="170.0" y="274.0" width="500.9" height="44.0" rx="6" fill="#24332c" fill-opacity="0.55"/>
+<text x="740.0" y="302.0" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#2e4038">250</text>
+<text x="170.0" y="338.0" font-family="Georgia, serif" font-size="13" fill="#5a6b60">mínimo ocioso 200</text>
+<text x="36" y="378" font-family="Georgia, serif" font-size="14" fill="#5a6b60">Nota do nível da água: 35/100 · 6 erro(s), 8 aviso(s), 5 info(s) · gráfico gerado pelo código (bin/ara459 grafico)</text>
+</svg>

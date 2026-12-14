@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220">
+  <rect width="440" height="220" rx="18" fill="#f3ead8"/>
+  <rect y="158" width="440" height="62" fill="#e6d7b4"/>
+  <g stroke="#75502c" stroke-width="7" stroke-linecap="round">
+    <line x1="96" y1="158" x2="118" y2="52"/>
+    <line x1="196" y1="158" x2="174" y2="52"/>
+    <line x1="96" y1="56" x2="196" y2="56"/>
+  </g>
+  <circle cx="146" cy="56" r="11" fill="#8a5f36" stroke="#54391d" stroke-width="3"/>
+  <line x1="146" y1="56" x2="146" y2="104" stroke="#8f8874" stroke-width="3"/>
+  <path d="M128 104 q18 -15 36 0" fill="none" stroke="#5c5546" stroke-width="3"/>
+  <path d="M126 104 L166 104 L160 136 L132 136 Z" fill="#7d8a90" stroke="#4c5c52" stroke-width="3"/>
+  <ellipse cx="146" cy="105" rx="18" ry="3.5" fill="#2f7d8c"/>
+  <g stroke="#6f6a5c" stroke-width="2.5">
+    <rect x="72" y="140" width="150" height="20" rx="8" fill="#b9b2a0"/>
+    <rect x="64" y="158" width="166" height="20" rx="8" fill="#a49c88"/>
+  </g>
+  <ellipse cx="146" cy="141" rx="58" ry="9" fill="#3c3428"/>
+  <g>
+    <rect x="252" y="140" width="28" height="16" rx="4" fill="#5c5546"/>
+    <rect x="260" y="100" width="14" height="46" fill="#8c3f2e"/>
+    <rect x="253" y="92" width="28" height="14" rx="5" fill="#a34a36"/>
+    <path d="M260 108 q-28 2 -33 24" fill="none" stroke="#8c3f2e" stroke-width="10" stroke-linecap="round"/>
+    <line x1="196" y1="86" x2="268" y2="94" stroke="#5c5546" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="196" cy="86" r="8" fill="#75502c" stroke="#54391d" stroke-width="3"/>
+    <path d="M227 136 q-2 22 -8 34" fill="none" stroke="#2f7d8c" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <text x="330" y="86" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#2e4038">ARA 459</text>
+  <text x="330" y="124" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#2f7d8c">Poço</text>
+  <text x="330" y="152" font-family="Georgia, serif" font-size="14" font-style="italic" fill="#5a6b60">Nem seco, nem</text>
+  <text x="330" y="172" font-family="Georgia, serif" font-size="14" font-style="italic" fill="#5a6b60">transbordando.</text>
+</svg>
